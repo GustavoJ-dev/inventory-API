@@ -1,3 +1,17 @@
 spring:
   application:
     name: catalog-inventory-service
+
+  datasource:
+    url: ${DB_URL:jdbc:mysql://localhost:3306/catalog_db?useSSL=false&serverTimezone=UTC}
+    username: ${MYSQL_CATALOG_USERNAME:Defina seu user no .env}
+    password: ${MYSQL_CATALOG_PASSWORD:Defina sua senha no .env}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+
+#  flyway:
+#    enabled: true
