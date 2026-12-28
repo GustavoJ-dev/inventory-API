@@ -1,0 +1,15 @@
+spring:
+  datasource:
+    url: ${DB_URL}
+    username: ${MYSQL_CATALOG_USERNAME}
+    password: ${MYSQL_CATALOG_PASSWORD}
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: false
+
+logging:
+  level:
+    root: INFO
+    com.gustavojdev.catalog: INFO
