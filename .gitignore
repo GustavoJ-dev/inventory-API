@@ -35,3 +35,4 @@ build/
 ### environments
 .env
 .env*
+!.env.example
